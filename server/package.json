@@ -1,0 +1,29 @@
+{
+  "name": "server",
+  "version": "1.0.1",
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "dev:api": "tsx watch src/api.ts",
+    "dev:worker": "tsx watch src/worker.ts",
+    "setup:db": "tsx src/setup-db.ts"
+  },
+  "dependencies": {
+    "bullmq": "^6.7.14",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "ioredis": "^6.1.1",
+    "knex": "^3.3.0",
+    "mysql2": "^3.26.6",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  }
+}
